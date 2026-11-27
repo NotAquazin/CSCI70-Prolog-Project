@@ -1,0 +1,35 @@
+% a
+?- employee(martha).
+
+% b
+?- employee(Employee).
+
+% c
+?- in_department(Employee, marketing).
+
+% d
+?- same_department(julia, jack),!.
+
+% e
+?- same_department(julia, martha),!.
+
+% f
+?- assigned(john, proj2).
+
+% g
+?- assigned(martha, Project).
+
+% h
+?- same_project(martha, josh),!.
+
+% i
+?- assigned(Employee, proj1).
+
+% j
+?- department_has_employees_on_projects(Department).
+
+% k
+?- department_has_employees(marketing),!.
+
+% l
+?- department_has_employees(accounting),!.

@@ -1,0 +1,2 @@
+# Ignore anything with "myTest" in its name
+*myTest*
