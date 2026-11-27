@@ -1,8 +1,8 @@
 % a
-
+?- status(proj3, Status).
 
 % b
-
+?- department_head(Head, marketing).
 
 % c
 
