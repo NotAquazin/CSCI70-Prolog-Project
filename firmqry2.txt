@@ -5,10 +5,10 @@
 ?- department_head(Head, marketing).
 
 % c
-
+?- busy(marketing),!.
 
 % d
-
+?- busy(sales),!.
 
 % e
 
