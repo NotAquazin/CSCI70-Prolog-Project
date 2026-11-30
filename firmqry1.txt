@@ -26,7 +26,7 @@
 ?- assigned(Employee, proj1).
 
 % j
-?- department_has_employees_on_projects(Department).
+?- setof(D, department_has_employees_on_projects(D), Departments).
 
 % k
 ?- department_has_employees(marketing),!.
