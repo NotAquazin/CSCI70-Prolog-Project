@@ -11,6 +11,7 @@
 ?- busy(sales),!.
 
 % e
-
+?- efficient(jack),!.
 
 % f
+?- efficient(martha),!.
